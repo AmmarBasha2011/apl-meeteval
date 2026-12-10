@@ -3,7 +3,7 @@
  "package": "meeteval",
  "version": "1.0.0",
  "title": "مكتبة meeteval للغة APL",
- "description": "مكتبة meeteval للغة APL. كلمات عربية للغة APL تلف حزمة meeteval.",
+ "description": "تقييم جودة الاجتماعات المنقولة نصيًا بأسماء عربية: معدّل خطأ الكلمات ومقاييس DER.",
  "entry": "meeteval_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
